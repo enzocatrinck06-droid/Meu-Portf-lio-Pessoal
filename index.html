@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Bootstrap Icons-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--Fim do Bootstrap Icons-->
+    <link rel="stylesheet" href="style.css">
+    <title>portfólio pessoal</title>
+</head>
+<body>
+<header>
+    <button id="theme-toggle">Alternar modo</button>
+    <script src="script.js"></script>
+    <nav class="menu-desktop">
+    <h1>Sobre mim</h1>
+    <div>
+<ul>
+    <a href="#Sobre mim">Sobre mim</a>
+    <a href="#Formação">Formação</a>
+    <a href="#portfólio">Portfólio</a>
+    <a href="#Contato">Contato</a>
+</ul>
+</nav>
+</header>
+<main>
+    <section class="topo do site">
+        <div class="interface">
+         <div class="flex">
+          <div class="txt-topo-site">
+            <h1>Oi, eu sou Enzo de Oliveira Catrinck Soares</h1> <!--Título-->
+            <br><br>
+            <p>Eu tenho 19 anos, moro em Guarujá/SP e sou um estudante de Ciencia da Computação (Uninter)
+                .<br><br> Desenvolvo códigos de programas e foco em aprende-los para melhorar minhas capacidades.<br><br>
+                 Eu gosto de aprender e praticar diversos conteúdos relacionados a área da computação como:<br><br> python, java, html e dentre outros.
+                </p> <!--parágrafo-->
+          </div><!--txt-topo-site-->
+
+          <div class="txt-topo-site"> 
+           <div class="img-topo-site">
+             <img src="WhatsApp Image 2026-05-07 at 13.11.19.jpeg" alt="Sobre mim"> <!--Adicionar Imagem para o portfólio-->
+           </div> 
+          </div><!--txt-topo-site-->
+        </div> <!--interface-->
+    </section> <!--interface-->
+
+    <section class="Formação">
+        <div class="interface">
+            <h2 class="título">Minha Formação</h2>
+            <div class="flex"> <!--Adicionando uma classe-->
+                <div class="Formação-box"> <!--Adicionando uma classe-->
+                <i class="bi bi-code-square"></i> <!--Adicionando um Íncone-->
+                <h3>Website</h3><!--Título-->
+                <p>Estou aprendendo a editar e criar sites com a ajuda do html e css, permitindo que eu possua mais experiência com os códigos e com cada função que um apresenta.</p>
+                </div><!--Formação-box-->
+
+                <div class="Formação-box">
+                <i class="bi bi-backpack"></i> <!--Adicionando um Íncone-->
+                <h3>Ensino Médio</h3><!--Título-->
+                <p>Eu comecei o Ensino Médio em 2022 e completei aos 18 anos em 2024.</p>
+                </div><!--Formação-box-->
+
+                <div class="Formação-box">
+                <i class="bi bi-book"></i> <!--Adicionando um Íncone-->
+                <h3>Cursando Bacharelado Ciência da Computação</h3> <!--Título-->
+                <p>Atualmente estou estudando e aprendendo Ciência da Computação na faculdade Uninter onde eu consegui completar quase um ano e meio de estudo.</p>
+                </div><!--Formação-box-->
+
+                <div class="Formação-box">
+                    <h3>Idioma</h3><!--Título-->
+                    <p>Inglês Avançado: Consigo ouvir e conversar diretamente com uma pessoa e também posso ler frases e textos em livros ou sites.
+                        <br><br>
+                        Portugês: Lingua Nativa </p>
+                </div>
+
+        </div><!--flex-->
+        </div><!--interface-->
+    </section><!--formação-->
+
+    <section class="portfólio">
+       <div class="interface">
+        <h2 class="título">Meu Portfólio</h2>
+        <div class="flex">
+           <div class="img-port" style="background-image: url(6-Novos-Recursos-Incriveis-com-Python-3.10.jpg);"></div> <!--Adicionando imagem no portfólio-->
+           <p>Projeto Python</p>
+           <div class="img-port" style="background-image: url(05.webp);"></div> <!--Adicionando imagem no portfólio-->
+           <p>Projeto Java </p>
+           <div class="img-port" style="background-image: url(diagrama-caso-uso.png);"></div> <!--Adicionando imagem no portfólio-->
+           <p>Projeto 3</p>
+        </div>
+           
+        </div><!--flex-->
+       </div><!--interface-->
+    </section><!--potfólio-->
+
+    <section class="contato">
+        <div class="interface">
+            <h2 class="título">Contato</h2>
+
+            <form action=""> <!--Adicionando um formulário-->
+                <input type="text" name="" id="" placeholder="Seu nome completo:"required> <!--Área de nome para o contato-->
+                <input type="text" name="" id="" placeholder="Seu E-mail:"required> <!--Área de e-mail para o contato-->
+                <input type="text" name="" id="" placeholder="Seu Número de Celular:"><!--Área de número para o contato-->
+                <textarea name="" id=""placeholder='Sua Mensagem'required></textarea><!--Área de mensagem para o contato-->
+                <div class="btn-enviar"><input type="submit" value="ENVIAR"></div>
+            </form>
+            <!-- Mensagem de sucesso oculta inicialmente -->
+        <div id="mensagemSucesso" hidden>
+        <h3>Mensagem enviada com sucesso!</h3>
+        <p>Obrigado pelo contato. Retornaremos em breve.</p>
+         </div>
+        </div><!--interface-->
+    </section><!--Contato-->
+ </main>
+
+<footer>
+    <div class="interface"></div>
+    <div class="linefooter borda">Enzo de Oliveira Catrinck Soares</div><!--linefooter-->
+    </div><!--interface-->
+</footer>
+
+
+
+</body>
+</html>
